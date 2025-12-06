@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Gerador de Nomes - Cities Data Pro</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../src/css/main.css">
+</head>
+<body>
+
+<header>
+  <h1>Gerador de Nomes</h1>
+  <p>Crie nomes realistas de tema brasileiro para sua cidade</p>
+</header>
+
+<div class="generator-container">
+
+  <h2>O que você quer gerar?</h2>
+
+  <select id="tipo">
+    <option value="cidade">Cidade</option>
+    <option value="rua">Rua</option>
+    <option value="avenida">Avenida</option>
+    <option value="bairro">Bairro</option>
+    <option value="distrito">Distrito</option>
+  </select>
+
+  <button onclick="gerarNome()">Gerar Nome</button>
+
+  <div id="resultado" class="result"></div>
+
+</div>
+
+<footer>
+  <a href="../index.html" style="color:#DE1A58;">← Voltar para o início</a>
+</footer>
+
+<script src="src\js\generator.js"></script>
+<script src="src\js\names.js"></script>
+
+</body>
+</html>
